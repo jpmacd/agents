@@ -1,0 +1,29 @@
+# Inverse gitignore: ignore everything by default
+*
+
+# Keep gitignore and core repo docs
+!.gitignore
+!AGENTS.md
+!README.md
+
+# Keep common project metadata
+!pyproject.toml
+!poetry.lock
+!package.json
+!package-lock.json
+!tsconfig.json
+!Dockerfile
+!docker-compose.yml
+!.env.example
+
+# Keep source and support directories
+!src/
+!src/**
+!tests/
+!tests/**
+!docs/
+!docs/**
+!scripts/
+!scripts/**
+!.github/
+!.github/**
